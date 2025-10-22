@@ -1,0 +1,6 @@
+[
+{
+  "directory": "C:\\Users\\gabr\\Desktop\\_WindowsContainer\\Raylib_xmake_Template",
+  "arguments": ["C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\cl.exe", "/c", "/nologo", "/MD", "/O2", "/std:c++latest", "/DRAYGUI_IMPLEMENTATION", "/EHsc", "/IC:\\Users\\gabr\\AppData\\Local\\.xmake\\packages\\r\\raygui\\4.0\\6d02227aba8647b5940476a15dd93f33\\include", "/IC:\\Users\\gabr\\AppData\\Local\\.xmake\\packages\\r\\raylib\\5.5\\a138b2661ef546978d1a03cb8e0b70e1\\include", "/DNDEBUG", "/Fobuild\\.objs\\TestEngine\\windows\\x64\\release\\src\\main.cpp.obj", "src\\main.cpp"],
+  "file": "src\\main.cpp"
+}]
